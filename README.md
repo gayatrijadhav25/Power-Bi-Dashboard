@@ -192,7 +192,7 @@ The dashboard helps businesses to:
 ---
 
 # 6. Screenshots / Demo
-
+https://github.com/gayatrijadhav25/Power-Bi-Dashboard/blob/main/Dashboard_Screenshot.png
 
 
 ---
